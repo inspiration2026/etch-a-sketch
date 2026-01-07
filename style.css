@@ -8,7 +8,7 @@
     display: flex;
     flex-wrap: wrap;
     flex-shrink: 0;
-    border: 2px solid rgb(127, 13, 27);
+    border: 2px solid rgb(90, 190, 24);
 }   
 .block {
     border: 2px solid rgba(12, 220, 231, 1);
@@ -17,16 +17,16 @@
     opacity: 1;
 }
 .block-hover {
-    background-color: rgb(10, 226, 21);
-    border: 2px solid rgb(10, 226, 21);
+    border: none;
     transition: background-color 0.03s linear;
+    transform: scale(1.2);
 }
 .button {
     width: 200px;
     height: 50px;
     color: white;
     font-weight: 900;
-    background-color: blue;
+    background-color: rgb(4, 66, 127);
     border-radius: 15px/12px;
     border-style: none;
     text-align: center;
@@ -36,5 +36,5 @@
     display: flex;
     flex-direction: row;
     justify-content: center;
-    margin: 20px;
+    margin: 40px;
 }
